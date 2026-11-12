@@ -1,0 +1,27 @@
+body {
+    background-color: #ffffcc;
+    text-align: center;
+    font-family: "Microsoft JhengHei", sans-serif;
+    padding: 20px;
+}
+
+h1 {
+    color: red;
+    font-size: 36pt;
+    margin-bottom: 20px;
+}
+
+.poet-img {
+    width: 200px;
+    height: auto;
+    border: 3px solid #5c4033;
+    border-radius: 20px;
+    display: block;
+    margin: 20px auto;
+}
+
+.poem-content {
+    color: brown;
+    font-size: 24pt;
+    line-height: 1.6;
+}

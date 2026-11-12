@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>詩文賞析 - 將進酒</title>
+    <style>
+        /* 整體網頁背景與預設字體設為粉紅色系 */
+        body {
+            background-color: #ffe6ee; /* 柔和粉紅色背景 */
+            color: #d63384;            /* 粉紅色預設文字（用於賞析與一般說明） */
+            font-family: "PMingLiU", "標楷體", "Microsoft JhengHei", serif;
+            margin: 0;
+            padding: 30px 20px;
+            text-align: center;
+            line-height: 1.8;
+        }
+
+        /* 頂部返回首頁連結 */
+        .nav-bar {
+            max-width: 850px;
+            margin: 0 auto 15px auto;
+            text-align: left;
+        }
+
+        .nav-bar a {
+            display: inline-block;
+            background-color: #ffccd5;
+            color: #a61e4d;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: bold;
+            padding: 8px 16px;
+            border-radius: 6px;
+            border: 1px solid #ff99ac;
+        }
+
+        .nav-bar a:hover {
+            background-color: #ffb3c1;
+        }
+
+        /* 詩標題：藍色、40點字 (40pt) */
+        .poem-title {
+            color: #0000FF; /* 藍色 */
+            font-size: 40pt; /* 40點字 */
+            font-weight: bold;
+            margin: 15px 0 25px 0;
+            letter-spacing: 6px;
+        }
+
+        /* 頁面中央李白畫像預留框：寬300px、高300px、深紫色框5px、圓角半徑50px */
+        .author-img-box {
+            width: 300px;
+            height: 300px;
+            margin: 0 auto 30px auto;           /* 水平置於頁面中央 */
+            border: 5px solid #4B0082;          /* 深紫色圖框 (5px) */
+            border-radius: 50px;                /* 四周做圓角 (半徑50px) */
+            background-color: #fff0f5;          /* 淡粉底色方便辨識預留位置 */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;                   /* 確保未來插入的圖片也會跟著裁切成50px圓角 */
+            box-shadow: 0 6px 15px rgba(75, 0, 130, 0.2);
+        }
+
+        /* 若後續放入 <img> 標籤時自動填滿 300x300 圓角框 */
+        .author-img-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* 詩內容：綠色、30點字 (30pt) */
+        .poem-content {
+            color: #008000; /* 綠色 */
+            font-size: 30pt; /* 30點字 */
+            font-weight: bold;
+            line-height: 1.7;
+            margin: 20px auto 40px auto;
+        }
+
+        /* 詩文賞析區塊（維持粉紅色系字體） */
+        .analysis-section {
+            max-width: 820px;
+            margin: 0 auto;
+            background-color: #fff5f8;
+            border: 2px solid #ffb3c6;
+            border-radius: 15px;
+            padding: 25px 35px;
+            text-align: left;
+            color: #c2255c; /* 深粉紅字體確保在淺粉底色上清晰易讀 */
+            font-size: 18px;
+        }
+
+        .analysis-section h2 {
+            color: #a61e4d;
+            font-size: 24px;
+            margin-top: 0;
+            border-bottom: 1px solid #ffb3c6;
+            padding-bottom: 8px;
+        }
+
+        /* 頁尾學號姓名 */
+        .footer {
+            margin-top: 35px;
+            font-size: 16px;
+            color: #d63384;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 返回首頁 -->
+    <div class="nav-bar">
+        <a href="index.html">← 返回個人資料首頁</a>
+    </div>
+
+    <!-- 詩標題：藍色、40點字 -->
+    <h1 class="poem-title">將進酒</h1>
+
+    <!-- 頁面中央李白畫像預留位置（300px、深紫色5px邊框、圓角50px） -->
+    <div class="author-img-box">
+        <img src="libai.jpg" alt="李白畫像">
+    </div>
+
+    <!-- 詩內容：綠色、30點字 -->
+    <div class="poem-content">
+        君不見黃河之水天上來，奔流到海不復回。<br>
+        君不見高堂明鏡悲白髮，朝如青絲暮成雪。<br>
+        人生得意須盡歡，莫使金樽空對月。<br>
+        天生我材必有用，千金散盡還復來。<br>
+        烹羊宰牛且為樂，會須一飲三百杯。<br>
+        岑夫子，丹丘生，將進酒，杯莫停。<br>
+        與君歌一曲，請君為我傾耳聽。<br>
+        鐘鼓饌玉不足貴，但願長醉不復醒。<br>
+        古來聖賢皆寂寞，惟有飲者留其名。<br>
+        陳王昔時宴平樂，斗酒十千恣歡謔。<br>
+        主人何為言少錢，徑須沽取對君酌。<br>
+        五花馬，千金裘，呼兒將出換美酒，與爾同銷萬古愁。
+    </div>
+
+    <!-- 詩文賞析 -->
+    <div class="analysis-section">
+        <h2>《將進酒》詩文賞析</h2>
+        <p><strong>1. 氣勢磅礡的開篇：</strong>開頭以黃河之水奔流不復回，以及明鏡白髮的感嘆起興，將空間的壯闊與時間的短促交織在一起，帶出歲月流逝的感慨。</p>
+        <p><strong>2. 自信與豁達的人生觀：</strong>「天生我材必有用，千金散盡還復來」展現了李白極度的自信與樂觀，即使懷才不遇依然不為金錢與世俗所拘束。</p>
+        <p><strong>3. 借酒消愁的深層情感：</strong>全詩表面寫盡飲酒作樂的狂放，實則在結尾「與爾同銷萬古愁」中點出內心報國無門的深沉鬱結，充滿浪漫主義的藝術感染力。</p>
+    </div>
+
+    <div class="footer">
+        學號：91318127 ｜ 姓名：潘逸諳
+    </div>
+
+</body>
+</html>

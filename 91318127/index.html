@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>個人資料</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: "Microsoft JhengHei", sans-serif;
+            background-color: #ffffff;
+        }
+
+        .info-box {
+            color: #0044cc;
+            background-color: #e6f2ff;
+            border: 2px solid #3399ff;
+            padding: 30px 50px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0, 102, 204, 0.1);
+        }
+
+        .info-title {
+            font-size: 32px;
+            font-weight: bold;
+            margin: 0 0 15px 0;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #99ccff;
+        }
+
+        .info-item {
+            font-size: 22px;
+            font-weight: bold;
+            line-height: 1.8;
+        }
+
+        .link-area {
+            margin-top: 22px;
+            padding-top: 18px;
+            border-top: 1px dashed #99ccff;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .poem-btn {
+            display: inline-block;
+            background-color: #0059b3;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            padding: 10px 24px;
+            border-radius: 6px;
+            transition: background-color 0.2s;
+        }
+
+        .poem-btn:hover {
+            background-color: #004080;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="info-box">
+        <h1 class="info-title">個人資料</h1>
+        <div class="info-item">學號：91318127</div>
+        <div class="info-item">姓名：潘逸諳</div>
+
+        <!-- 連往 poem1 與 poem2 的超連結按鈕 -->
+        <div class="link-area">
+            <a href="poem1.html" class="poem-btn">前往《將進酒》詩文賞析 1 →</a>
+            <a href="poem2.html" target="_blank" class="poem-btn">前往《烏衣巷》詩文賞析 2 →</a>
+        </div>
+    </div>
+
+</body>
+</html>
